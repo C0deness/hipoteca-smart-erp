@@ -1,0 +1,73 @@
+/* Tema Ocean - Se aplica cuando se selecciona */
+.ocean {
+  --background: hsl(204 60% 98%);
+  --foreground: hsl(204 70% 4%);
+  --muted: hsl(204 21% 89%);
+  --muted-foreground: hsl(204 15% 40%);
+  --popover: hsl(204 60% 98%);
+  --popover-foreground: hsl(204 70% 4%);
+  --card: hsl(204 60% 97%);
+  --card-foreground: hsl(204 70% 3%);
+  --border: hsl(220 13% 91%);
+  --input: hsl(220 13% 91%);
+  --primary: hsl(204 98% 31%);
+  --primary-foreground: hsl(0 0% 100%);
+  --secondary: hsl(204 4% 92%);
+  --secondary-foreground: hsl(204 4% 32%);
+  --accent: hsl(204 13% 83%);
+  --accent-foreground: hsl(204 13% 23%);
+  --destructive: hsl(15 88% 42%);
+  --destructive-foreground: hsl(0 0% 100%);
+  --ring: hsl(204 98% 31%);
+  --chart-1: hsl(204 98% 31%);
+  --chart-2: hsl(204 4% 92%);
+  --chart-3: hsl(204 13% 83%);
+  --chart-4: hsl(204 4% 95%);
+  --chart-5: hsl(204 101% 31%);
+  --radius: 0.5rem;
+
+  --sidebar: hsl(204 60% 98%);
+  --sidebar-foreground: hsl(204 70% 4%);
+  --sidebar-primary: hsl(204 98% 31%);
+  --sidebar-primary-foreground: hsl(0 0% 100%);
+  --sidebar-accent: hsl(204 13% 83%);
+  --sidebar-accent-foreground: hsl(204 13% 23%);
+  --sidebar-border: hsl(220 13% 91%);
+  --sidebar-ring: hsl(204 98% 31%);
+}
+
+.ocean.dark {
+  --background: hsl(204 43% 4%);
+  --foreground: hsl(204 31% 99%);
+  --muted: hsl(204 21% 11%);
+  --muted-foreground: hsl(204 15% 60%);
+  --popover: hsl(204 43% 4%);
+  --popover-foreground: hsl(204 31% 99%);
+  --card: hsl(204 43% 5%);
+  --card-foreground: hsl(0 0% 100%);
+  --border: hsl(215 27.9% 16.9%);
+  --input: hsl(215 27.9% 16.9%);
+  --primary: hsl(204 98% 31%);
+  --primary-foreground: hsl(0 0% 100%);
+  --secondary: hsl(204 3% 18%);
+  --secondary-foreground: hsl(204 3% 78%);
+  --accent: hsl(204 9% 28%);
+  --accent-foreground: hsl(204 9% 88%);
+  --destructive: hsl(15 88% 53%);
+  --destructive-foreground: hsl(0 0% 100%);
+  --ring: hsl(204 98% 31%);
+  --chart-1: hsl(204 98% 31%);
+  --chart-2: hsl(204 3% 18%);
+  --chart-3: hsl(204 9% 28%);
+  --chart-4: hsl(204 3% 21%);
+  --chart-5: hsl(204 101% 31%);
+
+  --sidebar: hsl(204 43% 4%);
+  --sidebar-foreground: hsl(204 31% 99%);
+  --sidebar-primary: hsl(204 98% 31%);
+  --sidebar-primary-foreground: hsl(0 0% 100%);
+  --sidebar-accent: hsl(204 9% 28%);
+  --sidebar-accent-foreground: hsl(204 9% 88%);
+  --sidebar-border: hsl(215 27.9% 16.9%);
+  --sidebar-ring: hsl(204 98% 31%);
+}
