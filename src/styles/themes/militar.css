@@ -1,0 +1,73 @@
+/* Tema Militar - Se aplica cuando se selecciona */
+.militar {
+  --background: hsl(64 38% 98%);
+  --foreground: hsl(64 58% 0%);
+  --muted: hsl(64 35% 94%);
+  --muted-foreground: hsl(64 13% 27%);
+  --popover: hsl(64 38% 98%);
+  --popover-foreground: hsl(64 58% 0%);
+  --card: hsl(64 38% 98%);
+  --card-foreground: hsl(64 58% 0%);
+  --border: hsl(64 2% 88%);
+  --input: hsl(64 2% 88%);
+  --primary: hsl(64 15% 61%);
+  --primary-foreground: hsl(64 15% 1%);
+  --secondary: hsl(64 11% 89%);
+  --secondary-foreground: hsl(64 11% 29%);
+  --accent: hsl(64 11% 89%);
+  --accent-foreground: hsl(64 11% 29%);
+  --destructive: hsl(8 93% 39%);
+  --destructive-foreground: hsl(0 0% 100%);
+  --ring: hsl(64 15% 61%);
+  --chart-1: hsl(64 15% 61%);
+  --chart-2: hsl(64 11% 89%);
+  --chart-3: hsl(64 11% 89%);
+  --chart-4: hsl(64 11% 92%);
+  --chart-5: hsl(64 18% 61%);
+  --radius: 0.5rem;
+
+  --sidebar: hsl(64 38% 98%);
+  --sidebar-foreground: hsl(64 58% 0%);
+  --sidebar-primary: hsl(64 15% 61%);
+  --sidebar-primary-foreground: hsl(64 15% 1%);
+  --sidebar-accent: hsl(64 11% 89%);
+  --sidebar-accent-foreground: hsl(64 11% 29%);
+  --sidebar-border: hsl(64 2% 88%);
+  --sidebar-ring: hsl(64 15% 61%);
+}
+
+.militar.dark {
+  --background: hsl(64 34% 4%);
+  --foreground: hsl(64 35% 97%);
+  --muted: hsl(64 35% 6%);
+  --muted-foreground: hsl(64 13% 73%);
+  --popover: hsl(64 34% 4%);
+  --popover-foreground: hsl(64 35% 97%);
+  --card: hsl(64 34% 4%);
+  --card-foreground: hsl(64 35% 97%);
+  --border: hsl(64 2% 12%);
+  --input: hsl(64 2% 12%);
+  --primary: hsl(64 15% 61%);
+  --primary-foreground: hsl(64 15% 1%);
+  --secondary: hsl(64 20% 10%);
+  --secondary-foreground: hsl(64 20% 70%);
+  --accent: hsl(64 20% 10%);
+  --accent-foreground: hsl(64 20% 70%);
+  --destructive: hsl(8 93% 49%);
+  --destructive-foreground: hsl(0 0% 100%);
+  --ring: hsl(64 15% 61%);
+  --chart-1: hsl(64 15% 61%);
+  --chart-2: hsl(64 20% 10%);
+  --chart-3: hsl(64 20% 10%);
+  --chart-4: hsl(64 20% 13%);
+  --chart-5: hsl(64 18% 61%);
+
+  --sidebar: hsl(64 34% 4%);
+  --sidebar-foreground: hsl(64 35% 97%);
+  --sidebar-primary: hsl(64 15% 61%);
+  --sidebar-primary-foreground: hsl(64 15% 1%);
+  --sidebar-accent: hsl(64 20% 10%);
+  --sidebar-accent-foreground: hsl(64 20% 70%);
+  --sidebar-border: hsl(64 2% 12%);
+  --sidebar-ring: hsl(64 15% 61%);
+}

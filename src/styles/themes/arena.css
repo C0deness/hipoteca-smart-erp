@@ -1,0 +1,73 @@
+/* Tema Arena - Se aplica cuando se selecciona */
+.arena {
+  --background: hsl(59 66% 98%);
+  --foreground: hsl(59 72% 0%);
+  --muted: hsl(59 32% 86%);
+  --muted-foreground: hsl(59 0% 28%);
+  --popover: hsl(59 66% 98%);
+  --popover-foreground: hsl(59 72% 0%);
+  --card: hsl(59 66% 97%);
+  --card-foreground: hsl(0 0% 0%);
+  --border: hsl(59 13% 93%);
+  --input: hsl(59 13% 93%);
+  --primary: hsl(59 46% 57%);
+  --primary-foreground: hsl(0 0% 0%);
+  --secondary: hsl(59 16% 87%);
+  --secondary-foreground: hsl(59 16% 27%);
+  --accent: hsl(59 23% 77%);
+  --accent-foreground: hsl(59 23% 17%);
+  --destructive: hsl(0 88% 37%);
+  --destructive-foreground: hsl(0 88% 97%);
+  --ring: hsl(59 46% 57%);
+  --chart-1: hsl(59 46% 57%);
+  --chart-2: hsl(59 16% 87%);
+  --chart-3: hsl(59 23% 77%);
+  --chart-4: hsl(59 16% 90%);
+  --chart-5: hsl(59 49% 57%);
+  --radius: 0.5rem;
+
+  --sidebar: hsl(59 66% 98%);
+  --sidebar-foreground: hsl(59 72% 0%);
+  --sidebar-primary: hsl(59 46% 57%);
+  --sidebar-primary-foreground: hsl(0 0% 0%);
+  --sidebar-accent: hsl(59 23% 77%);
+  --sidebar-accent-foreground: hsl(59 23% 17%);
+  --sidebar-border: hsl(59 13% 93%);
+  --sidebar-ring: hsl(59 46% 57%);
+}
+
+.arena.dark {
+  --background: hsl(59 43% 1%);
+  --foreground: hsl(59 23% 100%);
+  --muted: hsl(59 32% 14%);
+  --muted-foreground: hsl(59 0% 72%);
+  --popover: hsl(59 43% 1%);
+  --popover-foreground: hsl(59 23% 100%);
+  --card: hsl(59 43% 2%);
+  --card-foreground: hsl(0 0% 100%);
+  --border: hsl(59 13% 14%);
+  --input: hsl(59 13% 14%);
+  --primary: hsl(59 46% 57%);
+  --primary-foreground: hsl(0 0% 0%);
+  --secondary: hsl(59 6% 19%);
+  --secondary-foreground: hsl(59 6% 79%);
+  --accent: hsl(59 16% 27%);
+  --accent-foreground: hsl(59 16% 87%);
+  --destructive: hsl(0 88% 47%);
+  --destructive-foreground: hsl(0 0% 100%);
+  --ring: hsl(59 46% 57%);
+  --chart-1: hsl(59 46% 57%);
+  --chart-2: hsl(59 6% 19%);
+  --chart-3: hsl(59 16% 27%);
+  --chart-4: hsl(59 6% 22%);
+  --chart-5: hsl(59 49% 57%);
+
+  --sidebar: hsl(59 43% 1%);
+  --sidebar-foreground: hsl(59 23% 100%);
+  --sidebar-primary: hsl(59 46% 57%);
+  --sidebar-primary-foreground: hsl(0 0% 0%);
+  --sidebar-accent: hsl(59 16% 27%);
+  --sidebar-accent-foreground: hsl(59 16% 87%);
+  --sidebar-border: hsl(59 13% 14%);
+  --sidebar-ring: hsl(59 46% 57%);
+}
